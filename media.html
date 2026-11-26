@@ -1001,31 +1001,7 @@ footer {
     .timeline-item, .mobile-menu a { opacity: 1 !important; transform: none !important; }
 </style>
 </noscript>
-<!-- Google Analytics (GA4) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-CDYMNR14RB"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-CDYMNR14RB');
-</script>
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '2351974405321468');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2351974405321468&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+<script src="/consent.js" defer></script>
 </head>
 <body>
 
@@ -1110,7 +1086,7 @@ src="https://www.facebook.com/tr?id=2351974405321468&ev=PageView&noscript=1"
                 </div>
                 <h3>Електронни медии</h3>
                 <p>Статии и публикации от водещи новинарски сайтове и портали.</p>
-                <span class="count" id="news-count">1 материал</span>
+                <span class="count" id="news-count">2 материала</span>
             </a>
         </div>
     </section>
@@ -1175,7 +1151,7 @@ src="https://www.facebook.com/tr?id=2351974405321468&ev=PageView&noscript=1"
         <p class="copyright">© 2025 ЖК НОВА НАДЕЖДА. Всички права запазени.</p>
         <div class="footer-links">
             <a href="/cookie-policy">Политика за бисквитки</a>
-            <a href="#">Условия за ползване</a>
+            <a href="#" data-cookie-settings>Настройки за бисквитки</a>
         </div>
     </div>
 </footer>

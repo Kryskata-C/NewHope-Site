@@ -893,31 +893,7 @@ body.perf-low .video-background {
     .mobile-menu a { opacity: 1 !important; transform: none !important; }
 </style>
 </noscript>
-<!-- Google Analytics (GA4) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-CDYMNR14RB"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-CDYMNR14RB');
-</script>
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '2351974405321468');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2351974405321468&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+<script src="/consent.js" defer></script>
 </head>
 <body>
 <script>
@@ -1169,6 +1145,7 @@ src="https://www.facebook.com/tr?id=2351974405321468&ev=PageView&noscript=1"
         <p class="footer-text" style="color: var(--gold-main);">0889 21 21 16 | Офис Сливен, ул. Георги Сава Раковски 21</p>
         <div class="copyright">
             © 2025 ЖК НОВА НАДЕЖДА
+            <span style="display:block; margin-top:8px; font-size:12px;"><a href="/cookie-policy" style="color:inherit;">Политика за бисквитки</a> &nbsp;·&nbsp; <a href="#" data-cookie-settings style="color:inherit;">Настройки за бисквитки</a></span>
         </div>
     </footer>
 </div>
@@ -1537,32 +1514,5 @@ src="https://www.facebook.com/tr?id=2351974405321468&ev=PageView&noscript=1"
     }, 8000);
 </script>
 
-<!-- Cookie Consent -->
-<div id="cookieConsent" style="display:none; position:fixed; bottom:0; left:0; right:0; z-index:9999; background:rgba(5,5,5,0.95); border-top:1px solid rgba(212,175,55,0.3); padding:20px 24px; backdrop-filter:blur(10px); font-family:'Poppins',sans-serif;">
-    <div style="max-width:1200px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap;">
-        <p style="color:#b0b0b0; font-size:14px; margin:0; flex:1; min-width:250px; line-height:1.5;">
-            Този сайт използва бисквитки за анализ и подобряване на потребителското изживяване. Продължавайки да използвате сайта, вие се съгласявате с употребата на бисквитки. <a href="/cookie-policy" style="color:#D4AF37; text-decoration:underline;">Научете повече</a>
-        </p>
-        <div style="display:flex; gap:12px; flex-shrink:0;">
-            <button onclick="acceptCookies()" style="background:#D4AF37; color:#050505; border:none; padding:10px 24px; border-radius:30px; font-weight:600; font-size:13px; cursor:pointer; font-family:'Poppins',sans-serif; letter-spacing:0.5px; transition:background 0.3s;">Приемам</button>
-            <button onclick="declineCookies()" style="background:transparent; color:#b0b0b0; border:1px solid rgba(255,255,255,0.15); padding:10px 24px; border-radius:30px; font-weight:600; font-size:13px; cursor:pointer; font-family:'Poppins',sans-serif; letter-spacing:0.5px; transition:border-color 0.3s;">Отказвам</button>
-        </div>
-    </div>
-</div>
-<script>
-(function() {
-    if (!localStorage.getItem('nh_cookie_consent')) {
-        document.getElementById('cookieConsent').style.display = 'block';
-    }
-})();
-function acceptCookies() {
-    localStorage.setItem('nh_cookie_consent', 'accepted');
-    document.getElementById('cookieConsent').style.display = 'none';
-}
-function declineCookies() {
-    localStorage.setItem('nh_cookie_consent', 'declined');
-    document.getElementById('cookieConsent').style.display = 'none';
-}
-</script>
 </body>
 </html>
